@@ -36,14 +36,18 @@ public final class ModConfigScreen {
 
         // ---- Color (full RGBA) ----
         ConfigCategory color = builder.getOrCreateCategory(t("cat.color"));
-        color.addEntry(e.startIntSlider(t("red"), cfg.red, 0, 255)
-                .setDefaultValue(defaults.red).setSaveConsumer(v -> cfg.red = v).build());
-        color.addEntry(e.startIntSlider(t("green"), cfg.green, 0, 255)
-                .setDefaultValue(defaults.green).setSaveConsumer(v -> cfg.green = v).build());
-        color.addEntry(e.startIntSlider(t("blue"), cfg.blue, 0, 255)
-                .setDefaultValue(defaults.blue).setSaveConsumer(v -> cfg.blue = v).build());
-        color.addEntry(e.startIntSlider(t("alpha"), cfg.alpha, 0, 255)
-                .setDefaultValue(defaults.alpha).setSaveConsumer(v -> cfg.alpha = v).build());
+        // One ARGB field: shows a live color swatch next to the hex text (#AARRGGBB).
+        int argb = (cfg.alpha << 24) | (cfg.red << 16) | (cfg.green << 8) | cfg.blue;
+        int defArgb = (defaults.alpha << 24) | (defaults.red << 16) | (defaults.green << 8) | defaults.blue;
+        color.addEntry(e.startAlphaColorField(t("color"), argb)
+                .setDefaultValue(defArgb)
+                .setTooltip(t("color.tip"))
+                .setSaveConsumer(v -> {
+                    cfg.alpha = (v >>> 24) & 0xFF;
+                    cfg.red = (v >> 16) & 0xFF;
+                    cfg.green = (v >> 8) & 0xFF;
+                    cfg.blue = v & 0xFF;
+                }).build());
 
         // ---- Rendering ----
         ConfigCategory render = builder.getOrCreateCategory(t("cat.render"));

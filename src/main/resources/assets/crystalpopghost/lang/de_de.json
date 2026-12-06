@@ -7,6 +7,8 @@
   "config.crystalpopghost.showSelf": "Auch für dich selbst anzeigen",
   "config.crystalpopghost.window": "Kristall-Zeitfenster (Ticks)",
   "config.crystalpopghost.window.tip": "Wie viele Ticks Kristall-Explosion und Totem-Pop auseinander liegen dürfen. Standard 8.",
+  "config.crystalpopghost.color": "Hologramm-Farbe (#AARRGGBB)",
+  "config.crystalpopghost.color.tip": "Hex-Wert eingeben: AA = Deckkraft, RR GG BB = Rot/Grün/Blau. Das farbige Quadrat neben dem Feld ist die Live-Vorschau. Für die echteste Farbe den Modus „Einfarbiges Hologramm“ nutzen.",
   "config.crystalpopghost.red": "Rot",
   "config.crystalpopghost.green": "Grün",
   "config.crystalpopghost.blue": "Blau",

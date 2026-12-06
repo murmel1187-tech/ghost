@@ -7,6 +7,8 @@
   "config.crystalpopghost.showSelf": "Also show for yourself",
   "config.crystalpopghost.window": "Crystal match window (ticks)",
   "config.crystalpopghost.window.tip": "How many ticks the crystal explosion and the totem pop may be apart. Default 8.",
+  "config.crystalpopghost.color": "Hologram color (#AARRGGBB)",
+  "config.crystalpopghost.color.tip": "Type a hex value: AA = opacity, RR GG BB = red/green/blue. The colored square next to the field is the live preview. Use the Solid colored hologram mode for the truest color.",
   "config.crystalpopghost.red": "Red",
   "config.crystalpopghost.green": "Green",
   "config.crystalpopghost.blue": "Blue",

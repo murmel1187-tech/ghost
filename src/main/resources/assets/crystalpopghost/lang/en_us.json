@@ -18,5 +18,7 @@
   "config.crystalpopghost.disperse": "Disperse effect (rise + expand)",
   "config.crystalpopghost.drift": "Rise height (blocks)",
   "config.crystalpopghost.expand": "Expansion (%)",
-  "config.crystalpopghost.equipment": "Render equipment (opaque, vanilla layers)"
+  "config.crystalpopghost.showArmor": "Show armor (opaque)",
+  "config.crystalpopghost.showHeldItems": "Show items in hands (opaque)",
+  "config.crystalpopghost.equipment.tip": "Armor and items use vanilla layers and cannot be tinted or made translucent."
 }

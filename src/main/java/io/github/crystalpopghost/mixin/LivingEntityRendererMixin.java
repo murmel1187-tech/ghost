@@ -40,7 +40,8 @@ public abstract class LivingEntityRendererMixin {
     /** Armor / cape / held items use opaque vanilla layers -> hide them unless the user wants them. */
     @Inject(method = "shouldRenderFeatures", at = @At("HEAD"), cancellable = true)
     private void crystalpopghost$features(LivingEntityRenderState state, CallbackInfoReturnable<Boolean> cir) {
-        if (GhostRenderer.isRendering() && !ModConfig.get().renderEquipment) {
+        ModConfig cfg = ModConfig.get();
+        if (GhostRenderer.isRendering() && !cfg.showArmor && !cfg.showHeldItems) {
             cir.setReturnValue(false);
         }
     }

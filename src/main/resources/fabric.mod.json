@@ -6,6 +6,7 @@
   "description": "Client-side hologram of a player whose Totem of Undying was popped by an End Crystal explosion.",
   "authors": [ "You" ],
   "license": "MIT",
+  "icon": "assets/crystalpopghost/icon.png",
   "environment": "client",
   "entrypoints": {
     "client": [ "io.github.crystalpopghost.CrystalPopGhostClient" ],

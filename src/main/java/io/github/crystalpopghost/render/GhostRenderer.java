@@ -6,10 +6,13 @@ import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.network.AbstractClientPlayerEntity;
 import net.minecraft.client.render.command.OrderedRenderCommandQueue;
 import net.minecraft.client.render.entity.EntityRenderer;
+import net.minecraft.client.render.entity.state.ArmedEntityRenderState;
+import net.minecraft.client.render.entity.state.BipedEntityRenderState;
 import net.minecraft.client.render.entity.state.EntityRenderState;
 import net.minecraft.client.render.entity.state.LivingEntityRenderState;
 import net.minecraft.client.render.state.CameraRenderState;
 import net.minecraft.client.util.math.MatrixStack;
+import net.minecraft.item.ItemStack;
 import net.minecraft.util.Identifier;
 import net.minecraft.util.math.Vec3d;
 
@@ -71,6 +74,22 @@ public final class GhostRenderer {
             living.hurt = false;                      // no red hurt flash
             living.deathTime = 0f;
             living.invisibleToPlayer = false;
+        }
+        ModConfig cfg = ModConfig.get();
+        if (!cfg.showArmor) {
+            if (state instanceof BipedEntityRenderState biped) {
+                biped.equippedHeadStack = ItemStack.EMPTY;
+                biped.equippedChestStack = ItemStack.EMPTY;
+                biped.equippedLegsStack = ItemStack.EMPTY;
+                biped.equippedFeetStack = ItemStack.EMPTY;
+            }
+            if (state instanceof LivingEntityRenderState living) {
+                living.headItemRenderState.clear();
+            }
+        }
+        if (!cfg.showHeldItems && state instanceof ArmedEntityRenderState armed) {
+            armed.leftHandItemState.clear();
+            armed.rightHandItemState.clear();
         }
         return new Ghost(renderer, state, player.getX(), player.getY(), player.getZ());
     }

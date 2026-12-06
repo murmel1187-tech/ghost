@@ -29,7 +29,8 @@ public final class ModConfig {
     public float driftHeight = 0.8f;   // blocks the ghost rises over its lifetime
     public float expand = 0.15f;       // +15 % size over its lifetime
 
-    public boolean renderEquipment = false;
+    public boolean showArmor = false;       // armor, elytra, head items
+    public boolean showHeldItems = false;   // items in hands
     public int matchWindowTicks = 8;
 
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();

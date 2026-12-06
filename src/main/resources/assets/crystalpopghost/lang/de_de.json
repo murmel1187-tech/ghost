@@ -18,5 +18,7 @@
   "config.crystalpopghost.disperse": "Zerstreuen-Effekt (aufsteigen + ausdehnen)",
   "config.crystalpopghost.drift": "Steighöhe (Blöcke)",
   "config.crystalpopghost.expand": "Ausdehnung (%)",
-  "config.crystalpopghost.equipment": "Ausrüstung rendern (undurchsichtig, Vanilla-Layer)"
+  "config.crystalpopghost.showArmor": "Rüstung anzeigen (undurchsichtig)",
+  "config.crystalpopghost.showHeldItems": "Items in der Hand anzeigen (undurchsichtig)",
+  "config.crystalpopghost.equipment.tip": "Rüstung und Items nutzen Vanilla-Layer und können nicht eingefärbt oder transparent gemacht werden."
 }

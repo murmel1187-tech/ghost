@@ -67,9 +67,14 @@ public final class ModConfigScreen {
         render.addEntry(e.startIntSlider(t("expand"), Math.round(cfg.expand * 100f), 0, 100)
                 .setDefaultValue(Math.round(defaults.expand * 100f))
                 .setSaveConsumer(v -> cfg.expand = v / 100f).build());
-        render.addEntry(e.startBooleanToggle(t("equipment"), cfg.renderEquipment)
-                .setDefaultValue(defaults.renderEquipment)
-                .setSaveConsumer(v -> cfg.renderEquipment = v).build());
+        render.addEntry(e.startBooleanToggle(t("showArmor"), cfg.showArmor)
+                .setDefaultValue(defaults.showArmor)
+                .setTooltip(t("equipment.tip"))
+                .setSaveConsumer(v -> cfg.showArmor = v).build());
+        render.addEntry(e.startBooleanToggle(t("showHeldItems"), cfg.showHeldItems)
+                .setDefaultValue(defaults.showHeldItems)
+                .setTooltip(t("equipment.tip"))
+                .setSaveConsumer(v -> cfg.showHeldItems = v).build());
 
         return builder.build();
     }

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "crystalpopghost",
+  "version": "${version}",
+  "name": "Crystal Pop Ghost",
+  "description": "Client-side hologram of a player whose Totem of Undying was popped by an End Crystal explosion.",
+  "authors": [ "You" ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [ "io.github.crystalpopghost.CrystalPopGhostClient" ],
+    "modmenu": [ "io.github.crystalpopghost.config.ModMenuIntegration" ]
+  },
+  "mixins": [ "crystalpopghost.mixins.json" ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "cloth-config": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

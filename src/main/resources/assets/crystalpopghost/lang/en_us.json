@@ -1,0 +1,22 @@
+{
+  "config.crystalpopghost.title": "Crystal Pop Ghost",
+  "config.crystalpopghost.cat.general": "General",
+  "config.crystalpopghost.cat.color": "Hologram Color",
+  "config.crystalpopghost.cat.render": "Rendering",
+  "config.crystalpopghost.enabled": "Enable mod",
+  "config.crystalpopghost.showSelf": "Also show for yourself",
+  "config.crystalpopghost.window": "Crystal match window (ticks)",
+  "config.crystalpopghost.window.tip": "How many ticks the crystal explosion and the totem pop may be apart. Default 8.",
+  "config.crystalpopghost.red": "Red",
+  "config.crystalpopghost.green": "Green",
+  "config.crystalpopghost.blue": "Blue",
+  "config.crystalpopghost.alpha": "Alpha / Opacity",
+  "config.crystalpopghost.fade": "Fade duration",
+  "config.crystalpopghost.mode": "Render mode",
+  "config.crystalpopghost.mode.TINTED_SKIN": "Tint player skin",
+  "config.crystalpopghost.mode.SOLID_HOLOGRAM": "Solid colored hologram",
+  "config.crystalpopghost.disperse": "Disperse effect (rise + expand)",
+  "config.crystalpopghost.drift": "Rise height (blocks)",
+  "config.crystalpopghost.expand": "Expansion (%)",
+  "config.crystalpopghost.equipment": "Render equipment (opaque, vanilla layers)"
+}

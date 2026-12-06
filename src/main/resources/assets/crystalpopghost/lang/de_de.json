@@ -1,0 +1,22 @@
+{
+  "config.crystalpopghost.title": "Crystal Pop Ghost",
+  "config.crystalpopghost.cat.general": "Allgemein",
+  "config.crystalpopghost.cat.color": "Hologramm-Farbe",
+  "config.crystalpopghost.cat.render": "Darstellung",
+  "config.crystalpopghost.enabled": "Mod aktivieren",
+  "config.crystalpopghost.showSelf": "Auch für dich selbst anzeigen",
+  "config.crystalpopghost.window": "Kristall-Zeitfenster (Ticks)",
+  "config.crystalpopghost.window.tip": "Wie viele Ticks Kristall-Explosion und Totem-Pop auseinander liegen dürfen. Standard 8.",
+  "config.crystalpopghost.red": "Rot",
+  "config.crystalpopghost.green": "Grün",
+  "config.crystalpopghost.blue": "Blau",
+  "config.crystalpopghost.alpha": "Alpha / Deckkraft",
+  "config.crystalpopghost.fade": "Ausblend-Dauer",
+  "config.crystalpopghost.mode": "Darstellungsmodus",
+  "config.crystalpopghost.mode.TINTED_SKIN": "Spieler-Skin einfärben",
+  "config.crystalpopghost.mode.SOLID_HOLOGRAM": "Einfarbiges Hologramm",
+  "config.crystalpopghost.disperse": "Zerstreuen-Effekt (aufsteigen + ausdehnen)",
+  "config.crystalpopghost.drift": "Steighöhe (Blöcke)",
+  "config.crystalpopghost.expand": "Ausdehnung (%)",
+  "config.crystalpopghost.equipment": "Ausrüstung rendern (undurchsichtig, Vanilla-Layer)"
+}
